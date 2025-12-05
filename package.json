@@ -1,0 +1,47 @@
+{
+  "name": "@pickstar-2002/oneclick-test-generation-mcp",
+  "version": "1.0.1",
+  "description": "一键生成试题的MCP服务端 - One-click test generation MCP server",
+  "main": "dist/index.js",
+  "bin": {
+    "oneclick-test-generation-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "test-generation",
+    "qwen3",
+    "modelscope",
+    "education"
+  ],
+  "author": "pickstar-2002",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "openai": "^4.28.0",
+    "dotenv": "^16.3.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pickstar-2002/oneclick-test-generation-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pickstar-2002/oneclick-test-generation-mcp/issues"
+  },
+  "homepage": "https://github.com/pickstar-2002/oneclick-test-generation-mcp#readme"
+}
